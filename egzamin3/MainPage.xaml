@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="egzamin3.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25"
+            Margin="20">
+            
+
+            <Label
+                Text="Właściwosci czcionki"
+                Style="{StaticResource Headline}"
+                BackgroundColor="#558B2F"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+                x:Name="tekst1"
+
+              />
+            <Slider 
+                x:Name="slajd"
+                Maximum="40"
+              ValueChanged="OnSliderValueChanged" 
+                />
+            <Label
+                x:Name="tekst"
+                Text="Dzien dobry"
+                
+                />
+            <Button
+                x:Name="CounterBtn"
+                Text=">>" 
+                
+                BackgroundColor="#558B2F"
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Fill" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
